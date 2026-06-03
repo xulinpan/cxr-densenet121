@@ -1,0 +1,75 @@
+{
+  "n": 502,
+  "n_positive": 390,
+  "n_negative": 112,
+  "per_model_auroc": {
+    "CXR DenseNet-121": {
+      "auroc": 0.9511217948717954,
+      "se": 0.011499859628000514,
+      "ci95_low": 0.9285820700009144,
+      "ci95_high": 0.9736615197426763
+    },
+    "ImageNet ResNet-50": {
+      "auroc": 0.9286401098901098,
+      "se": 0.013814978136089773,
+      "ci95_low": 0.9015627527433738,
+      "ci95_high": 0.9557174670368458
+    },
+    "ImageNet EfficientNet-B0": {
+      "auroc": 0.926121794871795,
+      "se": 0.014304156864313945,
+      "ci95_low": 0.8980856474177397,
+      "ci95_high": 0.9541579423258504
+    },
+    "SVD-SVM": {
+      "auroc": 0.8611721611721614,
+      "se": 0.0196328128700915,
+      "ci95_low": 0.8226918479467821,
+      "ci95_high": 0.8996524743975408
+    }
+  },
+  "pairwise_delong": [
+    {
+      "model_a": "CXR DenseNet-121",
+      "model_b": "ImageNet ResNet-50",
+      "auc_diff": 0.022481684981685568,
+      "z": 1.7770560556536825,
+      "p_value": 0.07555901739371285
+    },
+    {
+      "model_a": "CXR DenseNet-121",
+      "model_b": "ImageNet EfficientNet-B0",
+      "auc_diff": 0.025000000000000355,
+      "z": 2.1321225778077335,
+      "p_value": 0.032996771005162184
+    },
+    {
+      "model_a": "CXR DenseNet-121",
+      "model_b": "SVD-SVM",
+      "auc_diff": 0.08994963369963394,
+      "z": 4.801034088233221,
+      "p_value": 1.5784839388910399e-06
+    },
+    {
+      "model_a": "ImageNet ResNet-50",
+      "model_b": "ImageNet EfficientNet-B0",
+      "auc_diff": 0.0025183150183147873,
+      "z": 0.24540513647100917,
+      "p_value": 0.8061427522657958
+    },
+    {
+      "model_a": "ImageNet ResNet-50",
+      "model_b": "SVD-SVM",
+      "auc_diff": 0.06746794871794837,
+      "z": 3.644231117855687,
+      "p_value": 0.0002681923449254775
+    },
+    {
+      "model_a": "ImageNet EfficientNet-B0",
+      "model_b": "SVD-SVM",
+      "auc_diff": 0.06494963369963358,
+      "z": 3.6408797141285754,
+      "p_value": 0.00027170806362075695
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+\begin{thebibliography}{10}
+
+\bibitem{cohen2022torchxrayvision}
+Joseph~Paul Cohen, Joseph~D. Viviano, Paul Bertin, Paul Morrison, Parsa
+  Torabian, Matteo Guarrera, Matthew~P. Lungren, Akshay Chaudhari, Rupert
+  Brooks, Mohammad Hashir, and Hadrien Bertrand.
+\newblock {TorchXRayVision}: A library of chest {X}-ray datasets and models.
+\newblock {\em Proceedings of Machine Learning Research}, 2022.
+
+\bibitem{huang2017densenet}
+Gao Huang, Zhuang Liu, Laurens van~der Maaten, and Kilian~Q. Weinberger.
+\newblock Densely connected convolutional networks.
+\newblock In {\em IEEE Conference on Computer Vision and Pattern Recognition
+  (CVPR)}, 2017.
+
+\bibitem{he2016resnet}
+Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun.
+\newblock Deep residual learning for image recognition.
+\newblock In {\em IEEE Conference on Computer Vision and Pattern Recognition
+  (CVPR)}, 2016.
+
+\bibitem{tan2019efficientnet}
+Mingxing Tan and Quoc~V. Le.
+\newblock {EfficientNet}: Rethinking model scaling for convolutional neural
+  networks.
+\newblock In {\em International Conference on Machine Learning (ICML)}, 2019.
+
+\bibitem{kermany2018identifying}
+Daniel~S. Kermany, Michael Goldbaum, Wenjia Cai, Carolina C.~S. Valentim,
+  Huiying Liang, Sally~L. Baxter, Alex McKeown, Ge~Yang, Xiaokang Wu, Fangbing
+  Yan, Justin Dong, Made~K. Prasadha, Jacqueline Pei, Magdalene Y.~L. Ting, Jie
+  Zhu, Christina Li, Sierra Hewett, Jason Dong, Ian Ziyar, Alexander Shi, Runze
+  Zhang, Lianghong Zheng, Rui Hou, William Shi, Xin Fu, Yaou Duan, Viet A.~N.
+  Huu, Cindy Wen, Edward~D. Zhang, Charlotte~L. Zhang, Oulan Li, Xiaobo Wang,
+  Michael~A. Singer, Xiaodong Sun, Jie Xu, Ali Tafreshi, M.~Anthony Lewis,
+  Huimin Xia, and Kang Zhang.
+\newblock Identifying medical diagnoses and treatable diseases by image-based
+  deep learning.
+\newblock {\em Cell}, 172(5):1122--1131.e9, 2018.
+
+\bibitem{shih2019rsna}
+George Shih, Carol~C. Wu, Safwan~S. Halabi, Marc~D. Kohli, Luciano~M.
+  Prevedello, Tessa~S. Cook, Arjun Sharma, Judith~K. Amorosa, Veronica Arteaga,
+  Maya Galperin-Aizenberg, Ritu~R. Gill, Myrna C.~B. Godoy, Stephen Hobbs, Jean
+  Jeudy, Archana Laroia, Palmi~N. Shah, Dharshan Vummidi, Kavitha Yaddanapudi,
+  and Anouk Stein.
+\newblock Augmenting the national institutes of health chest radiograph dataset
+  with expert annotations of possible pneumonia.
+\newblock {\em Radiology: Artificial Intelligence}, 1(1):e180041, 2019.
+
+\bibitem{delong1988comparing}
+Elizabeth~R. DeLong, David~M. DeLong, and Daniel~L. Clarke-Pearson.
+\newblock Comparing the areas under two or more correlated receiver operating
+  characteristic curves: A nonparametric approach.
+\newblock {\em Biometrics}, 44(3):837--845, 1988.
+
+\bibitem{selvaraju2017gradcam}
+Ramprasaath~R. Selvaraju, Michael Cogswell, Abhishek Das, Ramakrishna Vedantam,
+  Devi Parikh, and Dhruv Batra.
+\newblock {Grad-CAM}: Visual explanations from deep networks via gradient-based
+  localization.
+\newblock In {\em IEEE International Conference on Computer Vision (ICCV)},
+  2017.
+
+\bibitem{rajpurkar2017chexnet}
+Pranav Rajpurkar, Jeremy Irvin, Kaylie Zhu, Brandon Yang, Hershel Mehta, Tony
+  Duan, Daisy Ding, Aarti Bagul, Curtis Langlotz, Katie Shpanskaya, Matthew~P.
+  Lungren, and Andrew~Y. Ng.
+\newblock {CheXNet}: Radiologist-level pneumonia detection on chest {X}-rays
+  with deep learning.
+\newblock {\em arXiv preprint arXiv:1711.05225}, 2017.
+
+\bibitem{source2024rfxception}
+{Authors of the source manuscript}.
+\newblock Rf-xception-{ResNet50V2}: A chinese-language manuscript on covid-19
+  chest x-ray classification (cited as background only), 2024.
+\newblock PLACEHOLDER -- replace with the formal citation of the source
+  manuscript before submission.
+
+\end{thebibliography}

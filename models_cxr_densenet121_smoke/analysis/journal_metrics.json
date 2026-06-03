@@ -1,0 +1,60 @@
+{
+  "threshold": 0.5,
+  "n": 8,
+  "point_metrics": {
+    "accuracy": 0.5,
+    "precision": 0.5,
+    "sensitivity_recall": 1.0,
+    "specificity": 0.0,
+    "f1": 0.6666666666666666,
+    "auroc": 0.3125,
+    "auprc": 0.4511904761904762,
+    "confusion_matrix": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        4
+      ]
+    ]
+  },
+  "bootstrap_95ci": {
+    "accuracy": {
+      "mean": 0.54375,
+      "ci95_low": 0.25,
+      "ci95_high": 0.8156249999999998
+    },
+    "precision": {
+      "mean": 0.54375,
+      "ci95_low": 0.25,
+      "ci95_high": 0.8156249999999998
+    },
+    "sensitivity_recall": {
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "specificity": {
+      "mean": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "f1": {
+      "mean": 0.6884315684315684,
+      "ci95_low": 0.4,
+      "ci95_high": 0.897142857142857
+    },
+    "auroc": {
+      "mean": 0.28625,
+      "ci95_low": 0.0,
+      "ci95_high": 0.7624999999999993
+    },
+    "auprc": {
+      "mean": 0.5608361678004535,
+      "ci95_low": 0.3484126984126984,
+      "ci95_high": 0.9178443877551018
+    }
+  }
+}

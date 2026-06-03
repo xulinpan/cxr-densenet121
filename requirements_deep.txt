@@ -1,0 +1,9 @@
+torch
+torchvision
+torchxrayvision
+numpy
+pillow
+scikit-learn
+tqdm
+matplotlib
+python-docx

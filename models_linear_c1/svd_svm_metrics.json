@@ -1,0 +1,53 @@
+{
+  "accuracy": 0.8366533864541833,
+  "precision": 0.8392070484581498,
+  "recall": 0.9769230769230769,
+  "f1": 0.9028436018957346,
+  "roc_auc": 0.8611721611721611,
+  "confusion_matrix": [
+    [
+      39,
+      73
+    ],
+    [
+      9,
+      381
+    ]
+  ],
+  "classification_report": {
+    "NORMAL": {
+      "precision": 0.8125,
+      "recall": 0.3482142857142857,
+      "f1-score": 0.4875,
+      "support": 112.0
+    },
+    "PNEUMONIA": {
+      "precision": 0.8392070484581498,
+      "recall": 0.9769230769230769,
+      "f1-score": 0.9028436018957346,
+      "support": 390.0
+    },
+    "accuracy": 0.8366533864541833,
+    "macro avg": {
+      "precision": 0.8258535242290749,
+      "recall": 0.6625686813186813,
+      "f1-score": 0.6951718009478673,
+      "support": 502.0
+    },
+    "weighted avg": {
+      "precision": 0.8332485037822279,
+      "recall": 0.8366533864541833,
+      "f1-score": 0.8101773002775629,
+      "support": 502.0
+    }
+  },
+  "svd_explained_variance_ratio_sum": 0.901591420173645,
+  "train_class_counts": {
+    "NORMAL": 1341,
+    "PNEUMONIA": 3875
+  },
+  "test_class_counts": {
+    "NORMAL": 112,
+    "PNEUMONIA": 390
+  }
+}

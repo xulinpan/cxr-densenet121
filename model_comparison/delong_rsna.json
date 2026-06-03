@@ -1,0 +1,152 @@
+{
+  "target_any": {
+    "delong_pairwise": [
+      {
+        "model_a": "CXR DenseNet-121",
+        "model_b": "ImageNet ResNet-50",
+        "auc_diff": 0.04776666754854586,
+        "z": 16.46025148223146,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "CXR DenseNet-121",
+        "model_b": "ImageNet EfficientNet-B0",
+        "auc_diff": 0.05263178010593883,
+        "z": 20.07045662630206,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "CXR DenseNet-121",
+        "model_b": "SVD-SVM",
+        "auc_diff": 0.15143889449558046,
+        "z": 35.81493393651737,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "ImageNet ResNet-50",
+        "model_b": "ImageNet EfficientNet-B0",
+        "auc_diff": 0.00486511255739297,
+        "z": 1.7374941307440024,
+        "p_value": 0.0822999891102385
+      },
+      {
+        "model_a": "ImageNet ResNet-50",
+        "model_b": "SVD-SVM",
+        "auc_diff": 0.1036722269470346,
+        "z": 24.61660474743875,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "ImageNet EfficientNet-B0",
+        "model_b": "SVD-SVM",
+        "auc_diff": 0.09880711438964163,
+        "z": 23.115671536986273,
+        "p_value": 0.0
+      }
+    ],
+    "delong_per_model_auroc": {
+      "CXR DenseNet-121": {
+        "auroc": 0.8153154435131286,
+        "se": 0.002895849823089632,
+        "ci95_low": 0.8096395778598728,
+        "ci95_high": 0.8209913091663843
+      },
+      "ImageNet ResNet-50": {
+        "auroc": 0.7675487759645827,
+        "se": 0.00326885322158016,
+        "ci95_low": 0.7611418236502856,
+        "ci95_high": 0.7739557282788798
+      },
+      "ImageNet EfficientNet-B0": {
+        "auroc": 0.7626836634071897,
+        "se": 0.003230047251282065,
+        "ci95_low": 0.7563527707946769,
+        "ci95_high": 0.7690145560197026
+      },
+      "SVD-SVM": {
+        "auroc": 0.6638765490175481,
+        "se": 0.0037050213164638184,
+        "ci95_low": 0.656614707237279,
+        "ci95_high": 0.6711383907978172
+      }
+    },
+    "n": 26684,
+    "n_positive": 6012,
+    "n_negative": 20672
+  },
+  "clean": {
+    "delong_pairwise": [
+      {
+        "model_a": "CXR DenseNet-121",
+        "model_b": "ImageNet ResNet-50",
+        "auc_diff": 0.051637864631524755,
+        "z": 22.350435621375446,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "CXR DenseNet-121",
+        "model_b": "ImageNet EfficientNet-B0",
+        "auc_diff": 0.06165751951826426,
+        "z": 29.203914525233905,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "CXR DenseNet-121",
+        "model_b": "SVD-SVM",
+        "auc_diff": 0.20062824112630406,
+        "z": 47.93791424678611,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "ImageNet ResNet-50",
+        "model_b": "ImageNet EfficientNet-B0",
+        "auc_diff": 0.010019654886739504,
+        "z": 4.29542698211118,
+        "p_value": 1.7435742037053004e-05
+      },
+      {
+        "model_a": "ImageNet ResNet-50",
+        "model_b": "SVD-SVM",
+        "auc_diff": 0.1489903764947793,
+        "z": 34.32399286839911,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "ImageNet EfficientNet-B0",
+        "model_b": "SVD-SVM",
+        "auc_diff": 0.1389707216080398,
+        "z": 31.628287928555444,
+        "p_value": 0.0
+      }
+    ],
+    "delong_per_model_auroc": {
+      "CXR DenseNet-121": {
+        "auroc": 0.9477673001077273,
+        "se": 0.0017859521386156137,
+        "ci95_low": 0.9442668339160406,
+        "ci95_high": 0.9512677662994139
+      },
+      "ImageNet ResNet-50": {
+        "auroc": 0.8961294354762025,
+        "se": 0.0026590565410590616,
+        "ci95_low": 0.8909176846557267,
+        "ci95_high": 0.9013411862966783
+      },
+      "ImageNet EfficientNet-B0": {
+        "auroc": 0.886109780589463,
+        "se": 0.002725285534165141,
+        "ci95_low": 0.8807682209424993,
+        "ci95_high": 0.8914513402364267
+      },
+      "SVD-SVM": {
+        "auroc": 0.7471390589814232,
+        "se": 0.003999355260266125,
+        "ci95_low": 0.7393003226713016,
+        "ci95_high": 0.7549777952915447
+      }
+    },
+    "n": 14863,
+    "n_positive": 6012,
+    "n_negative": 8851
+  }
+}

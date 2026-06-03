@@ -1,0 +1,257 @@
+摘要 
+新型冠状肺炎（COVID-19）已在全球范围内成为一种大流行病, 对世界上 200
+多个国家的公共卫生产生了破坏性影响。由于使用逆转录聚合酶链反应 （RT-PCR）
+检测新型冠状肺炎是耗时且容易出错的，因 此替代检测方案之一是计算机断层扫
+描肺部 X光图像。在这项研究中，为了检测新型冠状肺炎确诊的患者，先将患者
+分为确诊病例和非确诊病例两类，并且提出了一个改良 Xception 和 ResNet50V2
+两种 CNN架构的改进组合，并在提取图片特征后的特征向量用随机森林对其分
+类（RF-Xception-ResNet50V2 模型）。在 100 张图片十折交叉验证下准确率为
+97%，比改进前增加了1%；。提出的方法在460张图片的验证集上准确率达到99.2%，
+比改进前增加了 1%；召回率提升了 1.56%。可供临床医生和放射科医生使用，用
+于诊断、验证和跟踪 COVID-19疑似病例。 
+ 
+ 
+关键词: 新型冠状肺炎；卷积神经网络；随机森林；深度学习；X光图像； 
+ 
+0 引言 
+新型冠状病毒肺炎（Corona Virus Disease 2019，COVID-19，以下用新冠
+肺炎），经过专家判断确认为一种新型的传染能力极强、有极大致死率的新型肺
+炎病毒，并且在世界范围内火速传播
+[1]
+。新冠肺炎是一种由严重急性呼吸综合征
+(SARS)和中东呼吸综合征(MERS)引起的疾病。新冠肺炎是由 SARS-CoV-2 引
+起的感染
+[2]
+。呼吸传播、潜伏期较长等特点使得新发冠状肺炎患者往往通过人群
+聚集、公共区域活动等方面感染，并在爆发的短时间内，有大量患者迅速到医院
+就诊
+[3]
+。目前，在 COVID-19疑似病例中已经使用了几种检测方法，如使用核酸
+扩增试验（NAAT） 、实时反转录聚合酶链反应（rRT-PCR） 、可用于检测患者抗
+体的血清学试验、通过寻求人类对感染的免疫反应检测病毒本身存在的抗原
+[4]
+。   
+但是使用 RT-PCR 检测该疾病非常耗时，即处理样品的时间约为 4 至 6 小
+时
+[5]
+，也给表示结果有很高的假阴性率
+[6]
+。另一种解决方案是从不同类型的放射
+成像方法（例如CT扫描或胸部 X射线图像）中检测SARS-COV-2
+[7]
+，嵌入自动
+计算机辅助诊断（CAD）的机器学习或深度学习可以用来提高效率和准确性
+[8]
+。
+
+一些深度学习模型，如递归神经网络（RNN） 、深度卷积神经网络（DNN）、 递 归
+神经网络、转移学习等，已被应用于利用放射学图像自动寻求疾病的特征
+[9]
+。 
+ 
+1 研究方法 
+1.1 随机森林 
+随机森林是一种有监督的学习算法。它通过一组决策树创造出“森林” ，通常
+使用“集成学习”方法训练
+[10]
+。集成学习方法的总体前提是，将几种学习模型结
+合起来可以改善最终结果。此外，它可以通过在训练和输出期间形成多个数字决
+策来处理，或通过课程模式或平均单个决策树的预测提供。随机森林可以处理决
+策树培训数据的过度拟合问题
+[11]
+。 
+ 
+1.2 ResNet50V2 算法结构 
+Resnet 网络的关键就在于其结构中的残差单元， 在残差网络单元中包含了跨
+层连接，图中的曲线可以将输入直接跨层传递，进行了同等映射，之后与经过卷
+积操作的结果相加
+[12]
+。残差网格模块如图 1 所示： 
+  
+图 1 残差网格模块图 
+Resnet50 网络中包含了 49 个卷积层、一个全连接层，模型结构图如图2。 
+
+
+ 
+图 2  Resnet50 结构图 
+ 
+在 resnet50 的基础上，resnet50-V2 用去重新安排激活函数使得 f 成为一个
+恒等映射。原始的残差单元（ResNet-v1 中的）如图 3 左图，BN 层被安排在了
+每一个 weight layer 后，并且 ReLU层被放在 BN层后（除了残差单元内部的最
+后一个 ReLU层（加和之后的 ReLU层） 。残差单元（ResNet-v2 中的）如图3 右
+图 BN层被安排在 weight layer 层后，并且后面接了 ReLU层和 weight layer层
+（残差单元内部）
+[13]
+。 
+ 
+图 3  Resnet50-v1、v2 残差单元结构图 
+ 
+1.3 Xception 算法结构 
+Xception 是 Google 继 Inception 后提出的对 Inception-v3 的另一种改进。
+
+
+深度为 126，包括 36 个卷积层来提取特征。一个全局平均池层被用来代替全连
+接层以减少参数的数量，并使用softmax函数来输出预测结果。36 个卷积层被结
+构化为 14 个模块，除了第一个和最后一个模块外，所有模块周围都有线性残差
+结构。36 个卷积层被分为 3 个部分：入口流；中间流和出口流。数据首先经过入
+口流，然后经过重复 8 次的中间流，最后经过出口流。入口流由 8 个卷积层组
+成，中间流由 8*3=24 个卷积层组成，出口流由 4 个卷积层组成
+[14]
+，模型结构如
+图 5。 
+ 
+图 4  Xception 结构图 
+ 
+1.4 改进 RF-Xception-ResNet50V2 模型 
+一个修改后的两个 CNN 架构的组合，命名为 Xception-ResNet50V2 模型，
+该系统具有强大的多种特征提取能力
+[15]
+。 我们的数据集中经过预处理的输入图像
+为 224x224 像素。Xception 和 ResNet50V2 都在输入图像的最后一个特征层提取
+器处产生一个 5×5×2048 大小的特征图。这两种架构产生的特征图大小相同，我
+们将它们的特征结合起来， 这样通过使用基于残差的层和基于初始化的层的协作，
+产生的语义特征的质量会得到改善。在这基础上在结尾处删除 solfmax 输出层，
+改为随机森林处理卷积神经网络提取的特征，最后进行分类。改进后的 RF-
+Xception-ResNet50V2 模型结构图如图 5： 
+
+
+ 
+图 5  RF-Xception-ResNet50V2 结构图 
+ 
+2 实验 
+2.1 数据集 
+在本文中，使用 COVID-Net 开源计划 COVIDx CXR-3 公开数据集
+[16]
+，下载时
+间为 2021 年 3 月 19 日的数据。其中包含来自至少 51 个国家的 15100 多名患者
+的多国队列的 16000 多张 CXR 图像。 该数据集包含来自1500 多名患者的 2,300 
+多张 COVID-19 阳性图像。我们收集了 COVID19 的胸部 X 光扫描图像和正常人
+的胸部 X光扫描图，组成二分类数据集。 
+本文采用了包含了 2300 张新冠肺炎阴性 X光图像、2300 张新冠肺炎阳性 X
+光图像共计 4600 张肺部 X 光图像作为实验对象。各取 1800 张图像作为机器学
+习的训练集；各取250 张图像作为学习检测测试集；剩余各250 张图像作为最终
+成果的验证集。具体图例如图 6： 
+ 
+
+
+图 6  病例图 
+2.2 评价指标体系 
+定义在两分类数据集混淆矩阵中， 衡量模型性能的指标通常有准确率
+（Accuracy） 、精确度（Precision） 、召回率（Recall）和 F1 分数（F1 score）， 公
+式如下: 
+准确率： 
+ /( )TPR TP TN TP FP TN FN=+ +++   
+召回率： 
+ /( )Recall TP TP FN= +   
+精确度： 
+ /( )Precision TP TP FP= +   
+F1 分数： 
+ 21 Recall PrecisionF Recall Precision
+××= +
+  
+ 
+2.4 实验环境 
+本本实验所采用的硬件配置为：显卡为 NVIDIA GeForce RTX 1050 Ti(显
+存 4 GB),处理器为 Intel.CoreTM i7-8750H CPU。软件环境为：Windows 10 系
+统，编程语言为 Python 3.7, 深度学习框架为 TensorFlow。 
+ 
+2.5 实验结果分析 
+首先对每个模型都使用相同的数据集进行训练，对三个不同模型别进行实验。
+训练模型初始学习率为 0.001，模型训练准确率变化如图 7： 
+
+ 
+图 7  模型准确率图 
+ 
+分别用四种不同模型结果对 500 张测试集图片进行预测，实验结果可以看
+出在训练中 ResNet50V2-Xception 模型准确率要高于 ResNet50V2 和 Xception 模
+型。如表 1，在预测集上，ResNet50V2-Xception 模型识别准确率比 ResNet50V2
+高 2%；比 Xception高 1.2%。改进后的 RF-Xception-ResNet50V2 模型，在预测
+集上的识别准确率在 99.2%，比改进前增加了 1%；召回率提升了 1.56%；F1 分
+数提升了 1.29%。各个模型结果如表 1： 
+ 
+模型 精确度 召回率 F1 分数 
+ResNet50V2 96.2% 93.58% 94.87% 
+Xception 97% 94.36% 95.66% 
+ResNet50V2-Xception 98.2% 96.65% 97.42% 
+RF-Xception-ResNet50V2 99.2% 98.21% 98.71% 
+表 1  对照实验结果数据表 
+ 
+ 
+ 
+其后，使用小样本阴性阳性病例样本各 50 张，对上述 4 中模型做十折交叉
+验证实验。可以看到改进后的 RF-Xception-ResNet50V2 模型依旧有较好的准确
+率和较小的波动。各个模型准确率如表 2： 
+
+模型 精确度 
+ResNet50V2 92%±3.53% 
+Xception 94%±2.87% 
+ResNet50V2-Xception 96%±2.39% 
+RF-Xception-ResNet50V2 97%±2.45% 
+表 2  十折交叉验证实验结果数据表 
+ 
+3 结语 
+十九大指出我国社会主要矛盾已经转化为人民日益增长的美好生活需要和
+不平衡不充分的发展之间的矛盾。在这样的国情下，新冠肺炎的辅助识别具有重
+要作用，尤其在一些医疗条件不发达的地区更为如此。为了更高效率和准确率的
+识别新冠肺炎，在这项研究中我们提出了一个新模型 RF-Xception-ResNet50V2，
+该算法融合了 Xception和 ResNet50V2 的在提取图像特征的优点，而且最后用随
+机森林处理提取到特征，进一步提高了准确率。实验结果表明，在新型冠状病毒
+肺炎肺部 X 光图片数据集下，RF-Xception-ResNet50V2 模型相比其他模型具有
+最好的分类效果，模型分类精确度为 99.2%，具有很高的实用性。 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+参考文献： 
+[1] AI T, YANG Z L, HOU H Y, et al. Correlation of Chest CT and RT -PCR Testing for 
+Coronavirus Disease 2019 (COVID -19) in China: A Report of 1014 Cases[J]. Radiology, 
+2020, 296(2):E32-E40. 
+[2] ZHANG W. Imaging changes of severe COVID- 19 pneumonia in advanc ed stage[J]. 
+Intensive Care Medicine, 2020, 46(5):841-843. 
+[3] XU Y, LI X F, ZHU B, et al. Characteristics of pediatric SARS-CoV-2 infection and potential 
+evidence for persistent fecal viral shedding[J]. Nature Medicine, 2020, 26(4):502-+. 
+[4] LEBLANC J J, GUBBAY J B, LI Y, et al. Real -time PCR-based SARS-CoV-2 detection in 
+Canadian laboratories[J]. Journal of Clinical Virology, 2020, 128. 
+[5] PATHAK Y, TIWARI A, STALIN S, et al. Deep Transfer Learning Based Classification Model 
+for COVID-19 Disease[J]. Irbm, 2022, 43(2):87-92. 
+[6] SHAH V, KENIYA R, SHRIDHARANI A, et al. Diagnosis of COVID-19 using CT scan images 
+and deep learning techniques[J]. Emergency Radiology, 2021, 28(3):497-505. 
+[7] SINGH D, KUMAR V, VAISHALI, et al. Classification of COVID -19 patients from chest CT 
+images using multi -objective differential evolution- based convolutional neural 
+networks[J]. European Journal of Clinical Microbiology & Infectious Diseases, 2020, 
+39(7):1379-1389. 
+[8] EL ASNAOUI K, CHAWKI Y. Using X -ray images and deep lea rning for automated 
+detection of coronavirus disease[J]. Journal of Biomolecular Structure & Dynamics, 2021, 
+39(10):3615-3626. 
+[9] CHOUHAN V, SINGH S K, KHAMPARIA A, et al. A Novel Transfer Learning Based Approach 
+for Pneumonia Detection in Chest X -ray Ima ges[J]. Applied Sciences -Basel, 2020, 
+10(2):559. 
+[10] 王奕森, 夏树涛. 集成学习之随机森林算法综述[J]. 信息通信技术, 2018, 12(01):49-55. 
+[11] BOUNTRIS P, HARITOU M, POULIAKIS A, et al. A decision support system based on an 
+ensemble of random forests for improving the management of w omen with abnormal 
+findings at cervical cancer screening[J]. Annu Int Conf IEEE Eng Med Biol Soc, 2015, 
+2015:8151-6. 
+[12] HE K M, ZHANG X Y, REN S Q, et al. Deep Residual Learning for Image Recognition[J]. 
+2016 Ieee Conference on Computer Vision and Pattern Recognition (Cvpr), 2016:770-778. 
+[13] HE K M, ZHANG X Y, REN S Q, et al. Identity Mappings in Deep Residual Networks[J]. 
+Computer Vision - Eccv 2016, Pt Iv, 2016, 9908:630-645. 
+[14] LO W W, YANG X, WANG Y P. An Xception Convolutional Neural Network for Malware 
+Classification with Transfer Learning[J]. 2019 10th Ifip International Conference on New 
+Technologies, Mobility and Security (Ntms), 2019. 
+[15] RAHIMZADEH M, ATTAR A. A modified deep convolutional neural network for detecting 
+COVID-19 and pneumonia  from chest X -ray images based on the concatenation of 
+Xception and ResNet50V2[J]. Inform Med Unlocked, 2020, 19:100360. 
+[16] WANG L D, LIN Z Q, WONG A. COVID-Net: a tailored deep convolutional neural network 
+design for detection of COVID- 19 cases from che st X-ray images[J]. Scientific Reports, 
+2020, 10(1). 
+ 

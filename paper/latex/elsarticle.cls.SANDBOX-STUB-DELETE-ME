@@ -1,0 +1,19 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesClass{elsarticle}[2024/01/01 v1.0 stub for syntax-checking only]
+\DeclareOption*{}
+\ProcessOptions\relax
+\LoadClass[12pt]{article}
+\RequirePackage[a4paper,margin=1in]{geometry}
+\RequirePackage{setspace}
+\doublespacing
+\newenvironment{frontmatter}{}{}
+\newenvironment{keyword}{\par\textbf{Keywords:} }{\par}
+\newenvironment{highlights}{\par\textbf{Highlights:}\begin{itemize}}{\end{itemize}}
+\newcommand{\journal}[1]{}
+\newcommand{\ead}[1]{\par\texttt{#1}}
+\newcommand{\cortext}[2]{}
+\providecommand{\affiliation}[2][]{\par\textit{#2}}
+\providecommand{\sep}{,\ }
+\newcommand{\corref}[1]{\ensuremath{^*}}
+% override \author and \affiliation to a simple form
+\renewcommand{\author}[2][]{\par\textbf{#2}}

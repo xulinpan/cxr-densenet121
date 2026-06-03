@@ -1,0 +1,91 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyperFirstAtBeginDocument{\AtBeginDocument}
+\HyperFirstAtBeginDocument{\ifx\hyper@anchor\@undefined
+\global\let\oldcontentsline\contentsline
+\gdef\contentsline#1#2#3#4{\oldcontentsline{#1}{#2}{#3}}
+\global\let\oldnewlabel\newlabel
+\gdef\newlabel#1#2{\newlabelxx{#1}#2}
+\gdef\newlabelxx#1#2#3#4#5#6{\oldnewlabel{#1}{{#2}{#3}}}
+\AtEndDocument{\ifx\hyper@anchor\@undefined
+\let\contentsline\oldcontentsline
+\let\newlabel\oldnewlabel
+\fi}
+\fi}
+\global\let\hyper@last\relax 
+\gdef\HyperFirstAtBeginDocument#1{#1}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\bibstyle{unsrt}
+\citation{cohen2022torchxrayvision}
+\citation{cohen2022torchxrayvision}
+\citation{huang2017densenet}
+\citation{he2016resnet}
+\citation{tan2019efficientnet}
+\citation{kermany2018identifying}
+\citation{shih2019rsna}
+\citation{delong1988comparing}
+\citation{selvaraju2017gradcam}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{2}{section.1}\protected@file@percent }
+\newlabel{sec:intro}{{1}{2}{Introduction}{section.1}{}}
+\citation{rajpurkar2017chexnet}
+\citation{cohen2022torchxrayvision}
+\citation{kermany2018identifying}
+\citation{source2024rfxception}
+\citation{kermany2018identifying}
+\@writefile{toc}{\contentsline {section}{\numberline {2}Related Work}{3}{section.2}\protected@file@percent }
+\newlabel{sec:related}{{2}{3}{Related Work}{section.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Materials and Methods}{3}{section.3}\protected@file@percent }
+\newlabel{sec:methods}{{3}{3}{Materials and Methods}{section.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Datasets}{3}{subsection.3.1}\protected@file@percent }
+\citation{shih2019rsna}
+\citation{cohen2022torchxrayvision}
+\citation{he2016resnet}
+\citation{tan2019efficientnet}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Models and Training}{4}{subsection.3.2}\protected@file@percent }
+\citation{delong1988comparing}
+\citation{selvaraju2017gradcam}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Evaluation}{5}{subsection.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4}Calibration and Attribution}{5}{subsection.3.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4}Results}{6}{section.4}\protected@file@percent }
+\newlabel{sec:results}{{4}{6}{Results}{section.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Internal Performance (Kermany)}{6}{subsection.4.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Internal Kermany held-out test discrimination.}}{6}{table.1}\protected@file@percent }
+\newlabel{tab:kermany}{{1}{6}{Internal Kermany held-out test discrimination}{table.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}External Validation (RSNA)}{6}{subsection.4.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces External RSNA \emph  {target\_any} results.}}{7}{table.2}\protected@file@percent }
+\newlabel{tab:rsna-any}{{2}{7}{External RSNA \emph {target\_any} results}{table.2}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces External RSNA \emph  {clean} (Normal vs.\ Lung Opacity) results.}}{7}{table.3}\protected@file@percent }
+\newlabel{tab:rsna-clean}{{3}{7}{External RSNA \emph {clean} (Normal vs.\ Lung Opacity) results}{table.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}Paired AUROC Comparison (DeLong)}{7}{subsection.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}Probabilistic Calibration}{7}{subsection.4.4}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Pairwise DeLong AUROC tests. $\Delta $AUROC is positive when Model\nobreakspace  {}A has the higher area.}}{8}{table.4}\protected@file@percent }
+\newlabel{tab:delong}{{4}{8}{Pairwise DeLong AUROC tests. $\Delta $AUROC is positive when Model~A has the higher area}{table.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Probabilistic calibration on Kermany and RSNA.}}{8}{table.5}\protected@file@percent }
+\newlabel{tab:calib}{{5}{8}{Probabilistic calibration on Kermany and RSNA}{table.5}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Reliability diagrams (10 equal-width bins) for the three deep models on each cohort. The dashed line is the line of perfect calibration. Annotations report Brier score, ECE, and the logistic calibration intercept ($a$) and slope ($b$).}}{9}{figure.1}\protected@file@percent }
+\newlabel{fig:reliability}{{1}{9}{Reliability diagrams (10 equal-width bins) for the three deep models on each cohort. The dashed line is the line of perfect calibration. Annotations report Brier score, ECE, and the logistic calibration intercept ($a$) and slope ($b$)}{figure.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.5}Failure Modes (Grad-CAM)}{9}{subsection.4.5}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Grad-CAM overlays on the highest-confidence DenseNet-121 errors. Rows top to bottom: Kermany false positives, Kermany false negatives, RSNA false positives, RSNA false negatives.}}{10}{figure.2}\protected@file@percent }
+\newlabel{fig:gradcam}{{2}{10}{Grad-CAM overlays on the highest-confidence DenseNet-121 errors. Rows top to bottom: Kermany false positives, Kermany false negatives, RSNA false positives, RSNA false negatives}{figure.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.6}Inference Throughput}{10}{subsection.4.6}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces Inference throughput on the Kermany test set (n = 502).}}{11}{table.6}\protected@file@percent }
+\newlabel{tab:speed}{{6}{11}{Inference throughput on the Kermany test set (n = 502)}{table.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Discussion}{11}{section.5}\protected@file@percent }
+\newlabel{sec:discussion}{{5}{11}{Discussion}{section.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6}Limitations and Future Work}{12}{section.6}\protected@file@percent }
+\newlabel{sec:limitations}{{6}{12}{Limitations and Future Work}{section.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7}Conclusion}{13}{section.7}\protected@file@percent }
+\newlabel{sec:conclusion}{{7}{13}{Conclusion}{section.7}{}}
+\bibdata{references}
+\bibcite{cohen2022torchxrayvision}{1}
+\bibcite{huang2017densenet}{2}
+\bibcite{he2016resnet}{3}
+\bibcite{tan2019efficientnet}{4}
+\bibcite{kermany2018identifying}{5}
+\bibcite{shih2019rsna}{6}
+\bibcite{delong1988comparing}{7}
+\bibcite{selvaraju2017gradcam}{8}
+\bibcite{rajpurkar2017chexnet}{9}
+\bibcite{source2024rfxception}{10}
+\gdef \@abspage@last{16}

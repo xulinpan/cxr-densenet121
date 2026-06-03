@@ -1,0 +1,34 @@
+[
+  {
+    "model": "SVD-SVM",
+    "device": "cpu",
+    "n_images": 502,
+    "seconds": 1.4038511000035214,
+    "images_per_second": 357.5877812103725,
+    "milliseconds_per_image": 2.796516135465182
+  },
+  {
+    "model": "CXR-pretrained DenseNet-121",
+    "device": "cuda",
+    "n_images": 502,
+    "seconds": 2.000513500002853,
+    "images_per_second": 250.9355722914562,
+    "milliseconds_per_image": 3.9850866533921376
+  },
+  {
+    "model": "ImageNet ResNet-50",
+    "device": "cuda",
+    "n_images": 502,
+    "seconds": 3.5328414000032353,
+    "images_per_second": 142.0952551109541,
+    "milliseconds_per_image": 7.0375326693291544
+  },
+  {
+    "model": "ImageNet EfficientNet-B0",
+    "device": "cuda",
+    "n_images": 502,
+    "seconds": 3.53070189999562,
+    "images_per_second": 142.1813605959265,
+    "milliseconds_per_image": 7.033270717122749
+  }
+]

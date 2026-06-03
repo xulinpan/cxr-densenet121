@@ -1,0 +1,34 @@
+# Model weights (too large for GitHub, use releases or HuggingFace)
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.h5
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.env
+.venv
+venv/
+env/
+
+# Data (RSNA dataset - do not commit raw data)
+rsna-pneumonia-detection-challenge/
+train/
+test/
+
+# Logs and temp
+*.log
+*.tmp
+move_to_xulin_ai_lab.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

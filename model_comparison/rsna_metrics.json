@@ -1,0 +1,598 @@
+{
+  "target_any": {
+    "scheme": "target_any",
+    "n": 26684,
+    "n_positive": 6012,
+    "n_negative": 20672,
+    "per_model": {
+      "CXR DenseNet-121": {
+        "threshold": 0.5,
+        "confusion_matrix": [
+          [
+            8913,
+            11759
+          ],
+          [
+            312,
+            5700
+          ]
+        ],
+        "accuracy": {
+          "point": 0.5476315394993254,
+          "ci95_low": 0.5417478638884725,
+          "ci95_high": 0.5533119097586569,
+          "n_valid_resamples": 500
+        },
+        "precision": {
+          "point": 0.32647917979265706,
+          "ci95_low": 0.31886764346387986,
+          "ci95_high": 0.33356915464995374,
+          "n_valid_resamples": 500
+        },
+        "sensitivity": {
+          "point": 0.9481037924151696,
+          "ci95_low": 0.9418130374559556,
+          "ci95_high": 0.9538873374738337,
+          "n_valid_resamples": 500
+        },
+        "specificity": {
+          "point": 0.4311629256965944,
+          "ci95_low": 0.424699093991715,
+          "ci95_high": 0.43774981543753716,
+          "n_valid_resamples": 500
+        },
+        "f1": {
+          "point": 0.4857057645605215,
+          "ci95_low": 0.4773617062785737,
+          "ci95_high": 0.4935250668730765,
+          "n_valid_resamples": 500
+        },
+        "auroc": {
+          "point": 0.8153154435131286,
+          "ci95_low": 0.8092838204847345,
+          "ci95_high": 0.8213845172023319,
+          "n_valid_resamples": 500
+        },
+        "auprc": {
+          "point": 0.5317432149737037,
+          "ci95_low": 0.5177729965662516,
+          "ci95_high": 0.5462694069313464,
+          "n_valid_resamples": 500
+        }
+      },
+      "ImageNet ResNet-50": {
+        "threshold": 0.5,
+        "confusion_matrix": [
+          [
+            8271,
+            12401
+          ],
+          [
+            462,
+            5550
+          ]
+        ],
+        "accuracy": {
+          "point": 0.5179508319592265,
+          "ci95_low": 0.511858229650727,
+          "ci95_high": 0.524157734972268,
+          "n_valid_resamples": 500
+        },
+        "precision": {
+          "point": 0.30917497632443874,
+          "ci95_low": 0.3019920537129057,
+          "ci95_high": 0.31606918740207135,
+          "n_valid_resamples": 500
+        },
+        "sensitivity": {
+          "point": 0.9231536926147704,
+          "ci95_low": 0.9163759209994653,
+          "ci95_high": 0.929476123617814,
+          "n_valid_resamples": 500
+        },
+        "specificity": {
+          "point": 0.4001064241486068,
+          "ci95_low": 0.3933903924774216,
+          "ci95_high": 0.40694891571140596,
+          "n_valid_resamples": 500
+        },
+        "f1": {
+          "point": 0.46321412177106375,
+          "ci95_low": 0.45502780936736587,
+          "ci95_high": 0.47100354874389144,
+          "n_valid_resamples": 500
+        },
+        "auroc": {
+          "point": 0.7675487759645827,
+          "ci95_low": 0.7616041566842815,
+          "ci95_high": 0.774065734576027,
+          "n_valid_resamples": 500
+        },
+        "auprc": {
+          "point": 0.44888858608095705,
+          "ci95_low": 0.43554235784916406,
+          "ci95_high": 0.46156357186258284,
+          "n_valid_resamples": 500
+        }
+      },
+      "ImageNet EfficientNet-B0": {
+        "threshold": 0.5,
+        "confusion_matrix": [
+          [
+            10227,
+            10445
+          ],
+          [
+            686,
+            5326
+          ]
+        ],
+        "accuracy": {
+          "point": 0.5828586418827761,
+          "ci95_low": 0.5772119997001949,
+          "ci95_high": 0.5888191425573377,
+          "n_valid_resamples": 500
+        },
+        "precision": {
+          "point": 0.33770845222243356,
+          "ci95_low": 0.3297364490245527,
+          "ci95_high": 0.345210804626904,
+          "n_valid_resamples": 500
+        },
+        "sensitivity": {
+          "point": 0.885894876912841,
+          "ci95_low": 0.8777283987522665,
+          "ci95_high": 0.893440772747583,
+          "n_valid_resamples": 500
+        },
+        "specificity": {
+          "point": 0.4947271671826625,
+          "ci95_low": 0.48808766820821403,
+          "ci95_high": 0.5011717486099247,
+          "n_valid_resamples": 500
+        },
+        "f1": {
+          "point": 0.4890051875315613,
+          "ci95_low": 0.4803504159604865,
+          "ci95_high": 0.4973538340234294,
+          "n_valid_resamples": 500
+        },
+        "auroc": {
+          "point": 0.7626836634071897,
+          "ci95_low": 0.7567415502640178,
+          "ci95_high": 0.7687685878692352,
+          "n_valid_resamples": 500
+        },
+        "auprc": {
+          "point": 0.4352326091328448,
+          "ci95_low": 0.4224259543394385,
+          "ci95_high": 0.44699957163765514,
+          "n_valid_resamples": 500
+        }
+      },
+      "SVD-SVM": {
+        "threshold": 0.0,
+        "confusion_matrix": [
+          [
+            9755,
+            10917
+          ],
+          [
+            1331,
+            4681
+          ]
+        ],
+        "accuracy": {
+          "point": 0.5409983510718033,
+          "ci95_low": 0.5351465297556588,
+          "ci95_high": 0.547106880527657,
+          "n_valid_resamples": 500
+        },
+        "precision": {
+          "point": 0.30010257725349404,
+          "ci95_low": 0.29204786050306925,
+          "ci95_high": 0.3071994299587981,
+          "n_valid_resamples": 500
+        },
+        "sensitivity": {
+          "point": 0.7786094477711244,
+          "ci95_low": 0.7691853158865946,
+          "ci95_high": 0.7903256157496584,
+          "n_valid_resamples": 500
+        },
+        "specificity": {
+          "point": 0.47189434984520123,
+          "ci95_low": 0.46487831770365184,
+          "ci95_high": 0.47869143536602826,
+          "n_valid_resamples": 500
+        },
+        "f1": {
+          "point": 0.4332253586302638,
+          "ci95_low": 0.4246170850272613,
+          "ci95_high": 0.44123079097371454,
+          "n_valid_resamples": 500
+        },
+        "auroc": {
+          "point": 0.663876549017548,
+          "ci95_low": 0.6573980330287015,
+          "ci95_high": 0.6720429458070176,
+          "n_valid_resamples": 500
+        },
+        "auprc": {
+          "point": 0.3158829154373046,
+          "ci95_low": 0.3069069510715673,
+          "ci95_high": 0.3256256229167233,
+          "n_valid_resamples": 500
+        }
+      }
+    },
+    "delong_per_model_auroc": {
+      "CXR DenseNet-121": {
+        "auroc": 0.8153154435131286,
+        "se": 0.002895849823089632,
+        "ci95_low": 0.8096395778598728,
+        "ci95_high": 0.8209913091663843
+      },
+      "ImageNet ResNet-50": {
+        "auroc": 0.7675487759645827,
+        "se": 0.00326885322158016,
+        "ci95_low": 0.7611418236502856,
+        "ci95_high": 0.7739557282788798
+      },
+      "ImageNet EfficientNet-B0": {
+        "auroc": 0.7626836634071897,
+        "se": 0.003230047251282065,
+        "ci95_low": 0.7563527707946769,
+        "ci95_high": 0.7690145560197026
+      },
+      "SVD-SVM": {
+        "auroc": 0.6638765490175481,
+        "se": 0.0037050213164638184,
+        "ci95_low": 0.656614707237279,
+        "ci95_high": 0.6711383907978172
+      }
+    },
+    "delong_pairwise": [
+      {
+        "model_a": "CXR DenseNet-121",
+        "model_b": "ImageNet ResNet-50",
+        "auc_diff": 0.04776666754854586,
+        "z": 16.46025148223146,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "CXR DenseNet-121",
+        "model_b": "ImageNet EfficientNet-B0",
+        "auc_diff": 0.05263178010593883,
+        "z": 20.07045662630206,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "CXR DenseNet-121",
+        "model_b": "SVD-SVM",
+        "auc_diff": 0.15143889449558046,
+        "z": 35.81493393651737,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "ImageNet ResNet-50",
+        "model_b": "ImageNet EfficientNet-B0",
+        "auc_diff": 0.00486511255739297,
+        "z": 1.7374941307440024,
+        "p_value": 0.0822999891102385
+      },
+      {
+        "model_a": "ImageNet ResNet-50",
+        "model_b": "SVD-SVM",
+        "auc_diff": 0.1036722269470346,
+        "z": 24.61660474743875,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "ImageNet EfficientNet-B0",
+        "model_b": "SVD-SVM",
+        "auc_diff": 0.09880711438964163,
+        "z": 23.115671536986273,
+        "p_value": 0.0
+      }
+    ]
+  },
+  "clean": {
+    "scheme": "clean",
+    "n": 14863,
+    "n_positive": 6012,
+    "n_negative": 8851,
+    "per_model": {
+      "CXR DenseNet-121": {
+        "threshold": 0.5,
+        "confusion_matrix": [
+          [
+            6520,
+            2331
+          ],
+          [
+            312,
+            5700
+          ]
+        ],
+        "accuracy": {
+          "point": 0.8221758729731549,
+          "ci95_low": 0.8159473188454551,
+          "ci95_high": 0.8278628136984458,
+          "n_valid_resamples": 500
+        },
+        "precision": {
+          "point": 0.709749719835637,
+          "ci95_low": 0.699855327183353,
+          "ci95_high": 0.7188171595696625,
+          "n_valid_resamples": 500
+        },
+        "sensitivity": {
+          "point": 0.9481037924151696,
+          "ci95_low": 0.9417737334287523,
+          "ci95_high": 0.9529621425971088,
+          "n_valid_resamples": 500
+        },
+        "specificity": {
+          "point": 0.7366399276917862,
+          "ci95_low": 0.7277871559064605,
+          "ci95_high": 0.7455792753638578,
+          "n_valid_resamples": 500
+        },
+        "f1": {
+          "point": 0.8117923520615253,
+          "ci95_low": 0.8042842189912816,
+          "ci95_high": 0.8184864454812002,
+          "n_valid_resamples": 500
+        },
+        "auroc": {
+          "point": 0.9477673001077271,
+          "ci95_low": 0.943983977454998,
+          "ci95_high": 0.9512607532610473,
+          "n_valid_resamples": 500
+        },
+        "auprc": {
+          "point": 0.9359151939258289,
+          "ci95_low": 0.93152483015721,
+          "ci95_high": 0.9401867735580725,
+          "n_valid_resamples": 500
+        }
+      },
+      "ImageNet ResNet-50": {
+        "threshold": 0.5,
+        "confusion_matrix": [
+          [
+            5628,
+            3223
+          ],
+          [
+            462,
+            5550
+          ]
+        ],
+        "accuracy": {
+          "point": 0.7520688959160331,
+          "ci95_low": 0.7454719773935276,
+          "ci95_high": 0.7587011370517392,
+          "n_valid_resamples": 500
+        },
+        "precision": {
+          "point": 0.632622820015958,
+          "ci95_low": 0.623216954671284,
+          "ci95_high": 0.6424851152115915,
+          "n_valid_resamples": 500
+        },
+        "sensitivity": {
+          "point": 0.9231536926147704,
+          "ci95_low": 0.9167480626923664,
+          "ci95_high": 0.9298890630386618,
+          "n_valid_resamples": 500
+        },
+        "specificity": {
+          "point": 0.6358603547621737,
+          "ci95_low": 0.6268497437106043,
+          "ci95_high": 0.6449100385340336,
+          "n_valid_resamples": 500
+        },
+        "f1": {
+          "point": 0.750760906323977,
+          "ci95_low": 0.7435157972212976,
+          "ci95_high": 0.7583871251837953,
+          "n_valid_resamples": 500
+        },
+        "auroc": {
+          "point": 0.8961294354762024,
+          "ci95_low": 0.8907887402903272,
+          "ci95_high": 0.9015219356643742,
+          "n_valid_resamples": 500
+        },
+        "auprc": {
+          "point": 0.8589692732075392,
+          "ci95_low": 0.8498380708926834,
+          "ci95_high": 0.8675107666402073,
+          "n_valid_resamples": 500
+        }
+      },
+      "ImageNet EfficientNet-B0": {
+        "threshold": 0.5,
+        "confusion_matrix": [
+          [
+            6436,
+            2415
+          ],
+          [
+            686,
+            5326
+          ]
+        ],
+        "accuracy": {
+          "point": 0.7913610980286617,
+          "ci95_low": 0.7851712305725628,
+          "ci95_high": 0.7979226939379668,
+          "n_valid_resamples": 500
+        },
+        "precision": {
+          "point": 0.6880248029970288,
+          "ci95_low": 0.6785922168973816,
+          "ci95_high": 0.6989369970009112,
+          "n_valid_resamples": 500
+        },
+        "sensitivity": {
+          "point": 0.885894876912841,
+          "ci95_low": 0.8784056338627473,
+          "ci95_high": 0.8938488481562902,
+          "n_valid_resamples": 500
+        },
+        "specificity": {
+          "point": 0.7271494746356344,
+          "ci95_low": 0.7182221390588998,
+          "ci95_high": 0.7366508097706985,
+          "n_valid_resamples": 500
+        },
+        "f1": {
+          "point": 0.7745219224896386,
+          "ci95_low": 0.7677377491765641,
+          "ci95_high": 0.7825080317533214,
+          "n_valid_resamples": 500
+        },
+        "auroc": {
+          "point": 0.8861097805894632,
+          "ci95_low": 0.8813941090151808,
+          "ci95_high": 0.8918112635031417,
+          "n_valid_resamples": 500
+        },
+        "auprc": {
+          "point": 0.8296265679730919,
+          "ci95_low": 0.8200214965595237,
+          "ci95_high": 0.8386755723220617,
+          "n_valid_resamples": 500
+        }
+      },
+      "SVD-SVM": {
+        "threshold": 0.0,
+        "confusion_matrix": [
+          [
+            5410,
+            3441
+          ],
+          [
+            1331,
+            4681
+          ]
+        ],
+        "accuracy": {
+          "point": 0.678934266298863,
+          "ci95_low": 0.671062369642737,
+          "ci95_high": 0.6872804951893965,
+          "n_valid_resamples": 500
+        },
+        "precision": {
+          "point": 0.5763358778625954,
+          "ci95_low": 0.5660151258054418,
+          "ci95_high": 0.5878466369022278,
+          "n_valid_resamples": 500
+        },
+        "sensitivity": {
+          "point": 0.7786094477711244,
+          "ci95_low": 0.7679870760639037,
+          "ci95_high": 0.7897614619179515,
+          "n_valid_resamples": 500
+        },
+        "specificity": {
+          "point": 0.6112303694497797,
+          "ci95_low": 0.6004362329206333,
+          "ci95_high": 0.6220762341276156,
+          "n_valid_resamples": 500
+        },
+        "f1": {
+          "point": 0.6623744163011178,
+          "ci95_low": 0.6537516123791332,
+          "ci95_high": 0.6716671389069251,
+          "n_valid_resamples": 500
+        },
+        "auroc": {
+          "point": 0.7471390589814233,
+          "ci95_low": 0.73881389134467,
+          "ci95_high": 0.755460000515131,
+          "n_valid_resamples": 500
+        },
+        "auprc": {
+          "point": 0.596237157894387,
+          "ci95_low": 0.5838385104063161,
+          "ci95_high": 0.6094732412225986,
+          "n_valid_resamples": 500
+        }
+      }
+    },
+    "delong_per_model_auroc": {
+      "CXR DenseNet-121": {
+        "auroc": 0.9477673001077273,
+        "se": 0.0017859521386156137,
+        "ci95_low": 0.9442668339160406,
+        "ci95_high": 0.9512677662994139
+      },
+      "ImageNet ResNet-50": {
+        "auroc": 0.8961294354762025,
+        "se": 0.0026590565410590616,
+        "ci95_low": 0.8909176846557267,
+        "ci95_high": 0.9013411862966783
+      },
+      "ImageNet EfficientNet-B0": {
+        "auroc": 0.886109780589463,
+        "se": 0.002725285534165141,
+        "ci95_low": 0.8807682209424993,
+        "ci95_high": 0.8914513402364267
+      },
+      "SVD-SVM": {
+        "auroc": 0.7471390589814232,
+        "se": 0.003999355260266125,
+        "ci95_low": 0.7393003226713016,
+        "ci95_high": 0.7549777952915447
+      }
+    },
+    "delong_pairwise": [
+      {
+        "model_a": "CXR DenseNet-121",
+        "model_b": "ImageNet ResNet-50",
+        "auc_diff": 0.051637864631524755,
+        "z": 22.350435621375446,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "CXR DenseNet-121",
+        "model_b": "ImageNet EfficientNet-B0",
+        "auc_diff": 0.06165751951826426,
+        "z": 29.203914525233905,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "CXR DenseNet-121",
+        "model_b": "SVD-SVM",
+        "auc_diff": 0.20062824112630406,
+        "z": 47.93791424678611,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "ImageNet ResNet-50",
+        "model_b": "ImageNet EfficientNet-B0",
+        "auc_diff": 0.010019654886739504,
+        "z": 4.29542698211118,
+        "p_value": 1.7435742037053004e-05
+      },
+      {
+        "model_a": "ImageNet ResNet-50",
+        "model_b": "SVD-SVM",
+        "auc_diff": 0.1489903764947793,
+        "z": 34.32399286839911,
+        "p_value": 0.0
+      },
+      {
+        "model_a": "ImageNet EfficientNet-B0",
+        "model_b": "SVD-SVM",
+        "auc_diff": 0.1389707216080398,
+        "z": 31.628287928555444,
+        "p_value": 0.0
+      }
+    ]
+  }
+}
